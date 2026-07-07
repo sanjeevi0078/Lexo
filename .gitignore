@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# WordNet download cache (build_dictionary.py re-fetches it)
+tools/cache/
+
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
